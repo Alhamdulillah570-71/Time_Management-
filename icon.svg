@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <radialGradient id="bgGrad" cx="50%" cy="40%" r="70%">
+      <stop offset="0%" stop-color="#1c2347"/>
+      <stop offset="60%" stop-color="#0f1430"/>
+      <stop offset="100%" stop-color="#070a1c"/>
+    </radialGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f4d06f"/>
+      <stop offset="50%" stop-color="#d4af37"/>
+      <stop offset="100%" stop-color="#b8941f"/>
+    </linearGradient>
+    <linearGradient id="goldGradSoft" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f4d06f" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#d4af37" stop-opacity="0.7"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- پاشبنەما -->
+  <rect width="512" height="512" rx="112" fill="url(#bgGrad)"/>
+
+  <!-- ئەستێرەی پاشبنەما -->
+  <g opacity="0.4">
+    <circle cx="80" cy="100" r="1.5" fill="#f4d06f"/>
+    <circle cx="420" cy="80" r="2" fill="#f4d06f"/>
+    <circle cx="450" cy="180" r="1.2" fill="#f4d06f"/>
+    <circle cx="60" cy="220" r="1.5" fill="#f4d06f"/>
+    <circle cx="430" cy="380" r="1.5" fill="#f4d06f"/>
+    <circle cx="80" cy="420" r="1.8" fill="#f4d06f"/>
+    <circle cx="120" cy="60" r="1" fill="#f4d06f"/>
+  </g>
+
+  <!-- چوارچێوەی ئەندازیاریی ئیسلامی -->
+  <g transform="translate(256 256)" opacity="0.15" stroke="#d4af37" stroke-width="1" fill="none">
+    <circle r="200"/>
+    <circle r="170"/>
+    <g>
+      <line x1="-200" y1="0" x2="200" y2="0"/>
+      <line x1="0" y1="-200" x2="0" y2="200"/>
+      <line x1="-141" y1="-141" x2="141" y2="141"/>
+      <line x1="-141" y1="141" x2="141" y2="-141"/>
+    </g>
+  </g>
+
+  <!-- بازنەی ناوەکی -->
+  <circle cx="256" cy="256" r="155" fill="none" stroke="url(#goldGrad)" stroke-width="3" opacity="0.8"/>
+  <circle cx="256" cy="256" r="148" fill="none" stroke="url(#goldGrad)" stroke-width="0.5" opacity="0.5"/>
+
+  <!-- نیشانەکانی پێنج کاتی نوێژ لەسەر کاتژمێر -->
+  <g fill="url(#goldGrad)" filter="url(#glow)">
+    <!-- کاتی نوێژەکان لە ٥ خاڵی هاوسەنگ -->
+    <g transform="translate(256 256)">
+      <!-- بەیانی - سەروو -->
+      <circle cx="0" cy="-128" r="7"/>
+      <!-- نیوەڕۆ - ڕاست‌سەروو -->
+      <circle cx="121.7" cy="-39.6" r="7"/>
+      <!-- عەسر - ڕاست‌خوارەوە -->
+      <circle cx="75.2" cy="103.5" r="7"/>
+      <!-- مەغریب - چەپ‌خوارەوە -->
+      <circle cx="-75.2" cy="103.5" r="7"/>
+      <!-- عیشا - چەپ‌سەروو -->
+      <circle cx="-121.7" cy="-39.6" r="7"/>
+    </g>
+  </g>
+
+  <!-- مانگی نوێ لە ناوەند -->
+  <g transform="translate(256 256)" filter="url(#glow)">
+    <path d="M -38 -52 A 65 65 0 1 0 -38 52 A 50 65 0 1 1 -38 -52 Z" 
+          fill="url(#goldGrad)"/>
+    <!-- ئەستێرە لەسەر مانگەکە -->
+    <g transform="translate(20 -10)">
+      <path d="M 0 -16 L 4.7 -4.9 L 16 -3.1 L 8 4.7 L 9.9 16 L 0 10.7 L -9.9 16 L -8 4.7 L -16 -3.1 L -4.7 -4.9 Z"
+            fill="url(#goldGradSoft)"/>
+    </g>
+  </g>
+
+  <!-- ڕەش‌بنە بە دەوری دیزاینەکە -->
+  <rect x="6" y="6" width="500" height="500" rx="106" fill="none" stroke="url(#goldGrad)" stroke-width="1.5" opacity="0.4"/>
+</svg>

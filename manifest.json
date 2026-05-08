@@ -1,0 +1,59 @@
+{
+  "name": "بەڕێوەبردنی کات",
+  "short_name": "Time Management",
+  "description": "بەڕێوەبردنی کاتی ڕۆژانە بە پێی کاتی نوێژەکانی پێنج‌گانە",
+  "lang": "ckb",
+  "dir": "rtl",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "portrait",
+  "background_color": "#0a0e27",
+  "theme_color": "#0a0e27",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "categories": ["lifestyle", "productivity", "religion"],
+  "shortcuts": [
+    {
+      "name": "ئەمڕۆ",
+      "short_name": "ئەمڕۆ",
+      "description": "بینینی پلانی ئەمڕۆ",
+      "url": "./index.html?view=today",
+      "icons": [{ "src": "icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "پلانی نوێ",
+      "short_name": "پلان",
+      "description": "تۆمارکردنی پلانی نوێ",
+      "url": "./index.html?view=plan",
+      "icons": [{ "src": "icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "پێداچوونەوە",
+      "short_name": "پێداچوونەوە",
+      "description": "بینینی پلانە پێشووەکان",
+      "url": "./index.html?view=review",
+      "icons": [{ "src": "icon-192.png", "sizes": "192x192" }]
+    }
+  ],
+  "prefer_related_applications": false
+}
